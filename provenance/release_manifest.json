@@ -15,8 +15,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1207,
-      "sha256": "cb92f99f99bca80485ec3be74284467f4647396e16bc7c86f1de8d08289414ee"
+      "bytes": 1283,
+      "sha256": "073d7e0293a8e9ef7483aa2818125075eb4a041afc06d2748eb5f43ad422b02e"
     },
     {
       "path": "LICENSE",
@@ -30,8 +30,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5886,
-      "sha256": "8c874b5e78af1c21f212875e3278a4983d5d36e7caf4342422602912cab5beb4"
+      "bytes": 6104,
+      "sha256": "134d08950d6366d97933c92d2f6e7a6e23508b29bb92b12505db714c8d8990c0"
     },
     {
       "path": "configs/archive/lenses_step2_surrogate.yaml",

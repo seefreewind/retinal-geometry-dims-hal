@@ -4,6 +4,8 @@ title: "Retinal geometry and field-dependent optical signals from DIMS and HAL s
 version: 1.0.0
 date-released: 2026-12-15
 type: software
+doi: 10.5281/zenodo.25239218
+url: "https://doi.org/10.5281/zenodo.25239218"
 license: MIT
 repository-code: "https://github.com/seefreewind/retinal-geometry-dims-hal"
 authors:

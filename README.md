@@ -62,6 +62,6 @@ The supplied Step 3b scripts enforce a protected Step 3 baseline. Use the archiv
 
 Code: MIT (`LICENSE`). Generated simulation data and derived source tables: CC BY 4.0 (`LICENSE-DATA`). Published source parameters, bibliographic metadata and optional dependencies retain their original rights. Literature full texts, Word manuscripts, author correspondence, credentials and local environments are excluded.
 
-Use `CITATION.cff` for authorship and version metadata. GitHub release v1.0.0 is intended for Zenodo archival after repository integration is enabled; cite the resulting version DOI when available.
+Use `CITATION.cff` for authorship and version metadata. The immutable [GitHub release v1.0.0](https://github.com/seefreewind/retinal-geometry-dims-hal/releases/tag/v1.0.0) is openly archived on Zenodo: [10.5281/zenodo.25239218](https://doi.org/10.5281/zenodo.25239218). Cite this version DOI for the archived code and data. The DOI was added to the main branch after archival; the v1.0.0 snapshot remains unchanged.
 
 AI assistance: ChatGPT 6.1sol assisted with code writing and formatting adjustments. Gemini 4 Neon assisted with translation and language polishing. Tool names are author supplied. The authors are responsible for the scientific content and final release.
