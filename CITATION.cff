@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this archived release when using the code or simulation data."
+title: "Retinal geometry and field-dependent optical signals from DIMS and HAL spectacle lenses: a virtual-cohort and global sensitivity study \u2014 code and simulation data"
+version: 1.0.0
+date-released: 2026-12-15
+type: software
+license: MIT
+repository-code: "https://github.com/seefreewind/retinal-geometry-dims-hal"
+authors:
+  - family-names: "Qiu"
+    given-names: "Ling"
+    affiliation: "The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
+  - family-names: "Zhang"
+    given-names: "Yu"
+    affiliation: "The Second Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
+  - family-names: "Zeng"
+    given-names: "Tiantian"
+    affiliation: "The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
+  - family-names: "Liu"
+    given-names: "Jiechen"
+    affiliation: "The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
+  - family-names: "Xu"
+    given-names: "Sisi"
+    affiliation: "The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"

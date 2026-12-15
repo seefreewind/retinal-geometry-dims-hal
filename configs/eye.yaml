@@ -1,0 +1,10 @@
+# Four-surface Navarro-like schematic model; indices at 555 nm are approximations.
+eye:
+  target_refraction_d: -3.0
+  al_mm: null  # solve axial refraction=-3 D by varying only AL
+  n_image: 1.336
+retinas:
+  Oblate: {rx_mm: 12.0, ry_mm: 12.0, qx: 0.8, qy: 0.8}
+  Spherical: {rx_mm: 12.0, ry_mm: 12.0, qx: 0.0, qy: 0.0}
+  # Typical morphology contrast changes R and Q jointly; not a Q-only experiment.
+  Prolate: {rx_mm: 14.0, ry_mm: 14.0, qx: -0.8, qy: -0.8}

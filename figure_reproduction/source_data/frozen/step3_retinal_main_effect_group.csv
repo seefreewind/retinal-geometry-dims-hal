@@ -1,0 +1,17 @@
+scenario,lens,metric,S1
+peripheral20,DIMS,D_mean_total,0.8210889330585444
+peripheral20,DIMS,F_myopic,0.7413573228534631
+peripheral20,DIMS,MTF_band,0.6375044390854788
+peripheral20,DIMS,delta_F_myopic,0.389864194429852
+peripheral20,HAL,D_mean_total,0.8591836056231682
+peripheral20,HAL,F_myopic,0.7840005043632079
+peripheral20,HAL,MTF_band,0.7628534931566988
+peripheral20,HAL,delta_F_myopic,0.5931236048120723
+reading,DIMS,D_mean_total,7.169734668272096e-06
+reading,DIMS,F_myopic,-5.004986390962564e-05
+reading,DIMS,MTF_band,-0.00018935329826700887
+reading,DIMS,delta_F_myopic,-4.0537072927403986e-05
+reading,HAL,D_mean_total,4.2403986112763874e-05
+reading,HAL,F_myopic,-4.153580344282842e-06
+reading,HAL,MTF_band,-0.00015552383124930422
+reading,HAL,delta_F_myopic,-1.7133250876141676e-05

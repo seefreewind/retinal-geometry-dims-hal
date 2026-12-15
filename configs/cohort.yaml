@@ -1,0 +1,77 @@
+seed: 20261210
+n_eyes: 300
+workers: 8
+sampling: latin_hypercube
+sr_range_d: [-6.0, -1.0]
+retina:
+  rx_intercept_mm: 12.91
+  rx_sr_slope_mm_per_d: 0.094
+  qx_intercept: 0.27
+  qx_sr_slope_per_d: 0.026
+  rx_sd_mm: 1.0
+  qx_sd: 0.25
+  rx_qx_correlation: 0.65
+  vertical_axis_log_sd: 0.025
+  tilt_sd_deg: 2.5
+  tilt_bounds_deg: [-5.0, 5.0]
+  rx_bounds_mm: [10.0, 15.5]
+  qx_bounds: [-0.35, 0.85]
+  semiaxis_bounds_mm: [8.0, 17.5]
+fields_deg: [-25.0, -15.0, 0.0, 15.0, 25.0]
+primary_rpr_definition: bare_eye_plus25_deg
+reading: {near_distance_mm: 400.0, gaze_y_deg: -15.0, accomm_lag_D: 1.0}
+bootstrap_replicates: 2000
+sobol:
+  base_n: 512
+  bootstrap_replicates: 2000
+  variables:
+    - {name: retinal_shape, bounds: population_shape_2.5_to_97.5_percentiles}
+    - {name: retinal_tilt_deg, bounds: [-5.0, 5.0]}
+    - {name: pupil_mm, bounds: [3.0, 5.5]}
+    - {name: lag_D, bounds: [0.0, 1.5]}
+    - {name: down_gaze_deg, bounds: [0.0, 20.0]}
+    - {name: vertex_mm, bounds: [10.0, 16.0]}
+    - {name: frame_slip_mm, bounds: [0.0, 4.0]}
+provenance:
+  sr_uniform:
+    classification: explicit_modeling_prior
+    detail: User-requested stratified design, not an estimated population prevalence distribution.
+  atchison_mean_relations:
+    doi: 10.1016/j.visres.2006.01.004
+    classification: user_supplied_relation_primary_coefficients_not_independently_verified
+    detail: Bibliographic record verified. The four coefficients supplied by the user are implemented verbatim; do not claim verified pediatric regression coefficients.
+  atchison_context:
+    doi: 10.1364/BOE.8.002386
+    classification: verified_primary_abstract
+    detail: Pope et al. 2017 MRI of 58 young adults reports oblateness decreasing with myopia, approximately spherical at 7-8 D; not a pediatric covariance source.
+  pediatric_shape:
+    doi: 10.1167/iovs.64.15.41
+    classification: verified_primary_abstract
+    detail: Kneepkens et al. 2023, 3637 children aged 10; 77.1% overall oblate, 47.4% of myopic eyes prolate. These are contextual observations, not enforced quotas.
+  stochastic_curvature:
+    url: https://arxiv.org/abs/2610.26544
+    classification: verified_preprint_full_text_and_supplement_S2
+    detail: Full text Table S2.1/S2.2 verified. Adults median age 63.2, 61/94 pseudophakic; not pediatric data. At AL 23.92 the paper reports conditional semiaxis SD 0.43/0.38/0.35 mm. These must not be mislabeled as vertex-curvature SD.
+    sgm_mean_AL_NT_IS_PA_mm: [23.85, 11.89, 11.66, 10.55]
+    sgm_covariance_mm2:
+      - [1.82, 0.56, 0.42, 0.81]
+      - [0.56, 0.36, 0.19, 0.18]
+      - [0.42, 0.19, 0.24, 0.16]
+      - [0.81, 0.18, 0.16, 0.48]
+    application: Documented external comparator; not silently transplanted into this pediatric-oriented broad-prior cohort. Vertex curvature Rx=ax^2/az has a different propagated SD.
+  covariance_and_scatter:
+    classification: explicit_modeling_prior
+    detail: Rx SD 1 mm, Q SD 0.25, latent correlation 0.65, vertical log-axis SD 0.025 and all truncation bounds are chosen research priors, NOT an empirical fit to the cited studies.
+  tilt:
+    classification: explicit_modeling_prior
+    detail: User-requested N(0,2.5 deg), truncated to +/-5 deg; no claim of a directly measured population distribution.
+  rpr_range:
+    classification: target_external_plausibility_check_not_sampling_filter
+    detail: Approximate -1.5 to +3 D clinical reference range is checked after generation; no filtering or tuning by optical outcomes.
+  h2_clinical_comparator:
+    doi: 10.3390/jcm11092294
+    classification: verified_primary_abstract
+    detail: Zhang et al. 2022 found better DIMS outcomes with baseline hyperopic than myopic RPR. No uniquely identified Zhang 2026 comparator was verified.
+  spectral_model:
+    classification: anchored_dispersion_approximation
+    detail: Ocular two-term Cauchy slopes from visisipy Navarro Abbe values; polycarbonate Sultanova Sellmeier, each anchored to the Step-2b n at 555 nm. Geometry is not refitted per wavelength.

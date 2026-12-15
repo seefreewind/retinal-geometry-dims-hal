@@ -1,0 +1,5 @@
+# Exact Table-1 r/N/R/Q/A6 and 1.10-mm diameter, including its tiny same-ring
+# overlaps. Source-faithful audit config; it cannot pass a strict nonoverlap Gate.
+extends: lenses.yaml
+HAL:
+  layout_policy: literal_table

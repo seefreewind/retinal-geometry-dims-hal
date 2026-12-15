@@ -1,0 +1,35 @@
+--- original/src/experiments/common.py
++++ public/src/experiments/common.py
+@@ -17,7 +17,7 @@
+ _signature_files += sorted((ROOT/"src/eye_model").glob("*.py"))+sorted((ROOT/"src/lens_model").glob("*.py"))+sorted((ROOT/"src/metrics").glob("*.py"))
+ _signature_files += [Path(__file__), ROOT/"scripts/step3_virtual_cohort.py", ROOT/"scripts/step3_sobol_gsa.py"]
+ ENGINE_SIGNATURE = hashlib.sha256(b"".join(p.read_bytes() for p in _signature_files)).hexdigest()[:20]
+-CHECKPOINTS = Path("/var/folders/2h/2jz586f94ss1l4_9htrp2z_m0000gn/T/opencode/step3_checkpoints")/ENGINE_SIGNATURE
++CHECKPOINTS = ROOT/".cache"/"step3_checkpoints"/ENGINE_SIGNATURE
+ METRICS = ["D_mean_total", "D_mean_carrier", "D_mean_lenslet", "F_myopic", "F_moderate", "F_excessive",
+            "IQR_D_lenslet", "MTF_6_cpd", "MTF_band", "delta_F_myopic", "delta_D_mean",
+            "delta_MTF_band", "delta_MTF_rel", "flip_to_myopic", "flip_to_hyperopic", "f_lenslet"]
+--- original/scripts/step3b_sobol_regimes.py
++++ public/scripts/step3b_sobol_regimes.py
+@@ -64,7 +64,7 @@
+     # and this script; no preexisting Step 3 cache or output is modified.
+     digest = hashlib.sha256((OUT/"step3_manifest.json").read_bytes()+Path(__file__).read_bytes()
+                             +(ROOT/"src/experiments/step3b_support.py").read_bytes()).hexdigest()[:20]
+-    cache_dir = Path("/var/folders/2h/2jz586f94ss1l4_9htrp2z_m0000gn/T/opencode")/f"step3b_{digest}"
++    cache_dir = (ROOT/".cache")/f"step3b_{digest}"
+     cache_dir.mkdir(parents=True, exist_ok=True)
+     # Time a real full new-node evaluation before starting the large pool.
+     start = time.perf_counter()
+--- original/figures.py
++++ public/figures.py
+@@ -31,9 +31,8 @@
+    records.append(dict(figure=fig,panel=panelid,metric=col,lens=r.get('lens',''),condition=condition,source_file=src,source_row=int(idx),source_keys=json.dumps({k:r[k] for k in ['eye_id','metric','aggregate','lens','field_deg','scenario','regime','variable','scope','model','predictor','baseline','record_type','group','grouping','definition','ring','grid','case','shape','frequency_cpd'] if k in r and pd.notna(r[k])},default=lambda v:v.item()),source_value=r[col],plotted_value=r[col],displayed_value=f'{r[col]:.6g}',confidence_interval_source=ci,sample_size=r.get('n',300 if 'eye_id'in frame else ''),unit='D' if col in ['D_mean_total','delta_D_mean','bare_rpr25_D','baseline_unilateral','baseline_bilateral'] else unit,difference=0,status='EXACT'))
+ def save(fig,name,caption,main=False,sourceframes=None):
+  folder=D/'figures'/('main' if main else 'supplementary');p=folder/name
+- fig.savefig(p.with_suffix('.pdf'));fig.savefig(p.with_suffix('.svg'))
++ fig.savefig(p.with_suffix('.svg'))
+  fig.savefig(p.with_suffix('.png'),dpi=300)
+- fig.savefig(p.with_suffix('.tiff'),dpi=600,pil_kwargs={'compression':'tiff_lzw'})
+  im=Image.open(p.with_suffix('.png')).convert('RGB'); im.thumbnail((1276,1800));im.save(D/'figures/preview'/f'{name}.png');ImageOps.grayscale(im).save(D/'figures/preview'/f'{name}_grayscale.png')
+  # Approximate full-severity deuteranopia display transform; statistical plots also encode lens by shape.
+  a=np.asarray(im)/255.; mat=np.array([[.367322,.860646,-.227968],[.280085,.672501,.047413],[-.01182,.04294,.968881]])

@@ -1,0 +1,12 @@
+{
+  "reference": "van Dam et al. arXiv:2610.26544 Supplement S2",
+  "AL_mm": 23.92,
+  "conditional_semiaxis_SD_mm": [
+    0.4332347027793453,
+    0.37825510317366917,
+    0.34569566746705754
+  ],
+  "delta_method_vertex_Rx_SD_mm": 1.2403273841280154,
+  "current_rx_sd_mm": 1.0,
+  "current_rx_sd_classification": "explicit_modeling_prior_not_direct_pediatric_estimate"
+}

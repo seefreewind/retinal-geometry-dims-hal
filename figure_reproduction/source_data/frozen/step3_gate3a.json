@@ -1,0 +1,23 @@
+{
+  "grid_passed": true,
+  "selected_grid": 97,
+  "smaller_qualifying_grids": [
+    97,
+    129
+  ],
+  "grid_fallback_to_reference": false,
+  "mean_evaluation_seconds": 0.06004389225017803,
+  "spectral_spearman": 0.9927564351312897,
+  "spectral_rank_agreement": 0.8888888888888888,
+  "strict_spectral_ordering_passed": false,
+  "spectral_max_abs_bias": 0.1407417783561281,
+  "projected_trace_only_cohort_minutes": 0.6754937878145029,
+  "projected_trace_only_sobol_minutes": 0.8646320484025637,
+  "seed": 20261210,
+  "extended_qualifying_grids": [
+    129
+  ],
+  "production_grid": 129,
+  "resolved_rank_agreement_at_0.01": 1.0,
+  "resolved_rank_comparisons": 18
+}

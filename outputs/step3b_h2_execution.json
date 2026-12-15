@@ -1,0 +1,20 @@
+{
+  "n_eyes": 300,
+  "original_main_rows": 5400,
+  "cohort_retraced": false,
+  "engine_modified": false,
+  "group_counts_unilateral": {
+    "hyperopic": 152,
+    "near_emmetropic": 109,
+    "myopic": 39
+  },
+  "group_counts_bilateral": {
+    "hyperopic": 154,
+    "near_emmetropic": 146
+  },
+  "SR_AL_pearson": -0.9997916035352216,
+  "SR_AL_spearman": -1.0,
+  "reason_SR_AL_not_jointly_entered": "AL was deterministically tuned from SR; separate sensitivity model avoids near-collinearity",
+  "exact_new_cohort_ray_threshold_statistics_available": false,
+  "existing_reference_eye_ray_thresholds_available": true
+}

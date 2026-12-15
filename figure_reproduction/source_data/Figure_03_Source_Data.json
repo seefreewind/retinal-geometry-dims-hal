@@ -1,0 +1,8 @@
+{
+  "files": [
+    "source_data/Figure_03_RPR_Spatial_Dependency_Source_Data_H2_eyes.csv",
+    "source_data/Figure_03_RPR_Spatial_Dependency_Source_Data_H2_correlations.csv",
+    "source_data/Figure_03_RPR_Spatial_Dependency_Source_Data_H2_regressions.csv"
+  ],
+  "transformations": "Display only; exact saved values or labelled geometry. No new statistical inference."
+}

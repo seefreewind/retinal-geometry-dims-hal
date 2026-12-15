@@ -1,0 +1,7 @@
+{
+  "files": [
+    "source_data/Figure_04_Global_Sensitivity_Source_Data_Sobol_indices.csv",
+    "source_data/Figure_04_Global_Sensitivity_Source_Data_Sobol_inputs.csv"
+  ],
+  "transformations": "Display only; exact saved values or labelled geometry. No new statistical inference."
+}

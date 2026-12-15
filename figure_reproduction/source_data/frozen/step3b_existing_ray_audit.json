@@ -1,0 +1,8 @@
+{
+  "source": "outputs/step2_wavefronts.npz",
+  "sha256": "1be236a929da48775f42ecf8a3946018cfc10fa7545d2e0844f81df53a6d9427",
+  "n_eyes": 1,
+  "primary_defocus_definition": "ray-slope secant about carrier/lenslet-vertex ray",
+  "retraced": false,
+  "warning": "Reference-eye thresholds cannot be used as 300-eye ray distributions"
+}

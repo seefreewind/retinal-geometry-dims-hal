@@ -1,0 +1,8 @@
+{
+  "files": [
+    "source_data/Figure_02_Optical_Robustness_Source_Data_H1_tests.csv",
+    "source_data/Figure_02_Optical_Robustness_Source_Data_H1_descriptives.csv",
+    "source_data/Figure_02_Optical_Robustness_Source_Data_eye_level.csv"
+  ],
+  "transformations": "Display only; exact saved values or labelled geometry. No new statistical inference."
+}

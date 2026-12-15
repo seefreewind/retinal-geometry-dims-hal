@@ -1,0 +1,10 @@
+check,passed
+SV0_mean_defocus,True
+SV0_myopic_fraction,True
+SV0_MTF6_and_above_15deg,True
+distance_HAL_fraction_and_carrier_contrast,True
+distance_HAL_conditional_IQR,True
+reading_HAL_fraction_and_carrier_contrast,True
+reading_HAL_conditional_IQR,True
+DIMS_nonoverlap_and_fill,True
+HAL_nonoverlap_and_fill,True

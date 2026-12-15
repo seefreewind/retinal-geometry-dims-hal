@@ -1,0 +1,16 @@
+{
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "pandas": "2.2.3",
+    "matplotlib": "3.11.0",
+    "PyYAML": "6.0.3",
+    "Pillow": "13.0.0",
+    "tabulate": "0.10.0"
+  },
+  "test_result": "75 passed, 4 optional backend checks skipped",
+  "figure_exports": "4 main + 9 supplementary display assets (S2 has distance and reading panels), SVG and PNG",
+  "new_cohort_simulation": false,
+  "numerical_outputs_and_configs": "byte-identical to frozen original"
+}

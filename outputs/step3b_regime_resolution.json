@@ -1,0 +1,9 @@
+{
+  "grid": 129,
+  "reference_grid": 257,
+  "cases": 24,
+  "max_abs_error_D": 0.011733075167702944,
+  "max_abs_error_MTF_band": 0.009923974035533897,
+  "D_tolerance_passed": true,
+  "MTF_tolerance_passed": true
+}

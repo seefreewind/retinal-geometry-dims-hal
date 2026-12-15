@@ -1,0 +1,18 @@
+{
+  "base_n": 512,
+  "k": 7,
+  "physical_nodes": 4608,
+  "grid": 129,
+  "workers": 8,
+  "benchmark_seconds_per_node": 0.9347926113332505,
+  "cold_start_seconds": 1.1735600410029292,
+  "wall_seconds": 737.8751382079972,
+  "source_matrix_sha256": "53a92e4beb861a089fd4189539a6ae5ba3a96fdcdbf22e1d08d0288534cf124c",
+  "reused_source_csv_sha256": "1f76e480f7316d9655916aeca894eefdbc2ea999e0fb9bdc7df26938500c91ad",
+  "new_trace_regimes": [
+    "far_minus20",
+    "near_plus20",
+    "near_minus20"
+  ],
+  "note": "Gaze remains an independent 0-20 deg input; 15 deg is the nominal reading label, not a fixed GSA input."
+}

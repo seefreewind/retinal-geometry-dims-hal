@@ -1,0 +1,121 @@
+source:
+  doi: 10.1364/BOE.558990
+  pmcid: PMC12339311
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12339311/
+  table: 1
+common:
+  vertex_distance_mm: 12.0
+  refractive_index: 1.586
+  center_thickness_mm: 1.0
+  front_radius_mm: 174.33
+  front_base_power_d: 3.361440945333563
+  front_q: 0.0
+  back_q: 0.0
+  back_radius_mm: null
+  prescription_d: -3.0
+  aperture_radius_mm: 30.0
+  rotation_center_mm: 13.5
+  pupil_diameter_mm: 4.0
+  wavelength_nm: 555.0
+  grid_size: 257
+  fft_padding: 4
+  reading_distance_mm: 400.0
+  carrier_calibration: best_mtf_6_15
+SV:
+  type: carrier
+DIMS:
+  clear_radius_mm: 4.7
+  treatment_inner_mm: 4.7
+  treatment_outer_mm: 16.5
+  pitch_mm: 1.5
+  diameter_mm: 1.03
+  add_d: 3.5
+  q: 0.0
+  layout: hexagonal
+HAL:
+  nominal_clear_radius_mm: 4.5
+  clear_radius_mm: 4.45
+  treatment_inner_mm: 4.45
+  treatment_outer_mm: 28.55
+  diameter_mm: 1.1
+  surface_definition: absolute_asphere_minus_carrier
+  layout_policy: minimum_radius_clearance
+  center_clearance_mm: 1.0e-06
+  rings:
+  - r_mm: 5.0
+    N: 28
+    add_d: 5.84
+    R_mm: 63.617
+    Q: -4267
+    A6_mm_inv5: -0.00844
+    phase_deg: 0.0
+  - r_mm: 7.3
+    N: 42
+    add_d: 5.84
+    R_mm: 63.617
+    Q: -4267
+    A6_mm_inv5: -0.00844
+    phase_deg: 0.0
+  - r_mm: 9.6
+    N: 56
+    add_d: 5.84
+    R_mm: 63.617
+    Q: -4267
+    A6_mm_inv5: -0.00844
+    phase_deg: 0.0
+  - r_mm: 11.9
+    N: 68
+    add_d: 5.84
+    R_mm: 63.617
+    Q: -4267
+    A6_mm_inv5: -0.00844
+    phase_deg: 0.0
+  - r_mm: 14.2
+    N: 80
+    add_d: 5.84
+    R_mm: 63.617
+    Q: -4267
+    A6_mm_inv5: -0.00844
+    phase_deg: 0.0
+  - r_mm: 16.7
+    N: 92
+    add_d: 5.05
+    R_mm: 69.5848
+    Q: -3239
+    A6_mm_inv5: -0.00787
+    phase_deg: 0.0
+  - r_mm: 18.9
+    N: 104
+    add_d: 4.79
+    R_mm: 71.8016
+    Q: -3058
+    A6_mm_inv5: -0.00758
+    phase_deg: 0.0
+  - r_mm: 21.1
+    N: 118
+    add_d: 4.34
+    R_mm: 75.9916
+    Q: -4216
+    A6_mm_inv5: -0.00657
+    phase_deg: 0.0
+  - r_mm: 23.4
+    N: 130
+    add_d: 4.15
+    R_mm: 77.9113
+    Q: -3674
+    A6_mm_inv5: -0.00626
+    phase_deg: 0.0
+  - r_mm: 25.7
+    N: 144
+    add_d: 4.11
+    R_mm: 78.3278
+    Q: -7904
+    A6_mm_inv5: -0.00498
+    phase_deg: 0.0
+  - r_mm: 28.0
+    N: 156
+    add_d: 3.49
+    R_mm: 85.4056
+    Q: -7442
+    A6_mm_inv5: -0.00448
+    phase_deg: 0.0

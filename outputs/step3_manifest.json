@@ -1,0 +1,473 @@
+{
+  "algorithm": "SHA256",
+  "seed": 20261210,
+  "self_hash_excluded": true,
+  "files": [
+    {
+      "path": "configs/cohort.yaml",
+      "bytes": 3991,
+      "sha256": "c49f6a2081a9b64c3833557a518176de95f6fb26d7c369cc1946c8f07643d4b1"
+    },
+    {
+      "path": "configs/lenses.yaml",
+      "bytes": 2545,
+      "sha256": "703bf9e142bfe4c800f079b7b07c8331b4043f519914d5097f351f083b09fe30"
+    },
+    {
+      "path": "configs/lenses_literal_table.yaml",
+      "bytes": 218,
+      "sha256": "2c95062e4e4314cc442ea2cb7defdc4b4c919945295539cfddd03242ed04e65e"
+    },
+    {
+      "path": "docs/step3_analysis.md",
+      "bytes": 28557,
+      "sha256": "3d8430c2ebb7f9835ca19446a5fa7f342ae2329d3bf123dd0428370dfe747873"
+    },
+    {
+      "path": "outputs/step3_cohort_distributions.pdf",
+      "bytes": 521149,
+      "sha256": "d6b0851730c2c475f8fc7ec6a756804b5d980af8ae551e6f27033a7b088ed1a0"
+    },
+    {
+      "path": "outputs/step3_cohort_distributions.png",
+      "bytes": 1442365,
+      "sha256": "b7c2f0207fd9bc7a6be475fe5dd51eeb4a4b1c28def66e6964072b0506ee581e"
+    },
+    {
+      "path": "outputs/step3_cohort_distributions.svg",
+      "bytes": 864263,
+      "sha256": "fed2ee6b59c1464915d93e1293be6eec6e7306f91c5e09a652f9884991c157b5"
+    },
+    {
+      "path": "outputs/step3_cohort_execution.json",
+      "bytes": 374,
+      "sha256": "441267e2b0c99974742c6e1029f3baf81e9df4ca077d82cbbefc3ffbc798cf04"
+    },
+    {
+      "path": "outputs/step3_cohort_optical_results.csv",
+      "bytes": 1660842,
+      "sha256": "45f0be00c7f75d6af0b6836d4b540ff73523f6f77d1c4c97e9e8dbcfbd0f765d"
+    },
+    {
+      "path": "outputs/step3_cohort_params.csv",
+      "bytes": 129568,
+      "sha256": "ae9df4da8ad54010c384e7120714add68775098f185215c34283713a6939f56b"
+    },
+    {
+      "path": "outputs/step3_environment.json",
+      "bytes": 357,
+      "sha256": "259ee957a8fe9c1ac530024e780db0ddde83c9d62f6efeb9f824b6cffdbc511c"
+    },
+    {
+      "path": "outputs/step3_extended_resolution_audit.csv",
+      "bytes": 5871,
+      "sha256": "f77dfefb2195ff77e81dd8467a95463186e89226711a7c6383a5530f0b99653b"
+    },
+    {
+      "path": "outputs/step3_eye_aggregates.csv",
+      "bytes": 1883082,
+      "sha256": "25bd208ad83028dfaadd7cdf2081df3651922851e6d8a3a194858f7b3b600a6c"
+    },
+    {
+      "path": "outputs/step3_gate3a.json",
+      "bytes": 663,
+      "sha256": "b1efec07f96fe5f6c5ac9ec606348a093f063abebd271d50ddc2bc508ba021d9"
+    },
+    {
+      "path": "outputs/step3_grid_convergence.csv",
+      "bytes": 4925,
+      "sha256": "dec22e638e69deee199c733a9e513277a6dabac71fc5b2d5f94c8f86afd89b30"
+    },
+    {
+      "path": "outputs/step3_h1_core_table.csv",
+      "bytes": 6621,
+      "sha256": "b66d77af953a7185f9bfb87441067b2df100e20c9b815bc201cc67209700de8f"
+    },
+    {
+      "path": "outputs/step3_h1_summary.csv",
+      "bytes": 8797,
+      "sha256": "b2ca8c803ed45ced0eb6c65b33a9b564068730f187baf119e2cfccc01ffbfb21"
+    },
+    {
+      "path": "outputs/step3_h1_variance_tests.csv",
+      "bytes": 4395,
+      "sha256": "25827ed4024ed11c9f78dd8b9c7b85c0352282a6d20fff512c63e5f3f05c6dea"
+    },
+    {
+      "path": "outputs/step3_h2_core_table.csv",
+      "bytes": 2074,
+      "sha256": "7057b52de93d92e31d27133c73e0e090a9904929abf448897f08906d760d4a27"
+    },
+    {
+      "path": "outputs/step3_h2_group_summary.csv",
+      "bytes": 54361,
+      "sha256": "cb76b41351c6f5a1ba3743568f410483242d42a1cfd7bfdc23475dfa382d705d"
+    },
+    {
+      "path": "outputs/step3_h2_tests.csv",
+      "bytes": 28170,
+      "sha256": "037c8eafd9d6e436231da941d0250fa8d5bdd951b96be94ea9085cc079272bb1"
+    },
+    {
+      "path": "outputs/step3_hypothesis_tests.csv",
+      "bytes": 34184,
+      "sha256": "11e67acb7ce3c7babd13f31e3947bc59294e7533fabeb74886cd16e9fd3760ac"
+    },
+    {
+      "path": "outputs/step3_layout_sensitivity.csv",
+      "bytes": 2352,
+      "sha256": "7d1a40de74575dd7b7198345d44ff475a16b8e399de9ed36fe7b39037de1482b"
+    },
+    {
+      "path": "outputs/step3_literature_prior_audit.json",
+      "bytes": 368,
+      "sha256": "59407b2b696ae819f097e08ba404acd1e8a76eabcee71f0144bd2a3a2c8add91"
+    },
+    {
+      "path": "outputs/step3_polychromatic_check.csv",
+      "bytes": 3190,
+      "sha256": "69a3192ebd10774a78289b36c15c03e4e2d392c283f3cbac21b5fae0ab7e32a6"
+    },
+    {
+      "path": "outputs/step3_polychromatic_shape_trends.csv",
+      "bytes": 988,
+      "sha256": "55fafe081476b28e21249838b3646f97667c84b7e9f836be8e06f665ca779992"
+    },
+    {
+      "path": "outputs/step3_retinal_main_effect_group.csv",
+      "bytes": 803,
+      "sha256": "1f1faa00707b77a0df1c33de8eafbfc6415b7d636b988db33ff8d04592140917"
+    },
+    {
+      "path": "outputs/step3_rpr_stratification.pdf",
+      "bytes": 42335,
+      "sha256": "ed663fa404214979a001cc57a89d1bfff219e7145a489e40170c81e283f55695"
+    },
+    {
+      "path": "outputs/step3_rpr_stratification.png",
+      "bytes": 380449,
+      "sha256": "3a7cad9b0aab1bdd0599aadff55cde9203939774a70a8be39d65a64fbc19a700"
+    },
+    {
+      "path": "outputs/step3_rpr_stratification.svg",
+      "bytes": 57466,
+      "sha256": "981a4ac593438493b788c10b0be5cc3d8dd1079074895118dadd2f7e33c33b4d"
+    },
+    {
+      "path": "outputs/step3_shape_tertile_summary.csv",
+      "bytes": 12216,
+      "sha256": "3b44ce26baf44c3cf24ac5c296b6c5fac20b7826adbbefddabd05309a2371c1d"
+    },
+    {
+      "path": "outputs/step3_sobol_convergence.csv",
+      "bytes": 1602,
+      "sha256": "b958cee8f2d379bb90df6a1bf2a60813d35a8a9d85bba6797ffbfce89c77a40c"
+    },
+    {
+      "path": "outputs/step3_sobol_evaluations.csv",
+      "bytes": 1965100,
+      "sha256": "1f76e480f7316d9655916aeca894eefdbc2ea999e0fb9bdc7df26938500c91ad"
+    },
+    {
+      "path": "outputs/step3_sobol_execution.json",
+      "bytes": 587,
+      "sha256": "4b96aaa6345d58624a82b3c439e8d0078a7b2517b20f346ca80ef3e6089c2ce6"
+    },
+    {
+      "path": "outputs/step3_sobol_indices.csv",
+      "bytes": 20478,
+      "sha256": "3ca96b2c325b65ced4b36e28db95c7ae4bd6916040e29296e48538d4a07ddcac"
+    },
+    {
+      "path": "outputs/step3_sobol_pilot128_evaluations.csv",
+      "bytes": 490420,
+      "sha256": "43c1e18ea8d9561fd63b50f5fce1794758b07eca5159766c1e18c4a098852480"
+    },
+    {
+      "path": "outputs/step3_sobol_pilot128_execution.json",
+      "bytes": 586,
+      "sha256": "5be4cb9bd369e5b3977822bf3e4b28317987479bd3dd4f878e22ad7e21327a22"
+    },
+    {
+      "path": "outputs/step3_sobol_pilot128_indices.csv",
+      "bytes": 20445,
+      "sha256": "c138fcbd3a7d30715cf4757a4bf6138257113017ef22b3168997a2b7efb0b715"
+    },
+    {
+      "path": "outputs/step3_sobol_pilot128_shape_rankings.csv",
+      "bytes": 3200,
+      "sha256": "18ca72cfdf8dc257af0b686a252e96f6122537cdbd5e975c821da443e31b7ce1"
+    },
+    {
+      "path": "outputs/step3_sobol_sensitivity.pdf",
+      "bytes": 53635,
+      "sha256": "6da712f1794ce8cda974c01f7aefef511fd318b107cbd0343a49c96491455efa"
+    },
+    {
+      "path": "outputs/step3_sobol_sensitivity.png",
+      "bytes": 643398,
+      "sha256": "205fa3ef79ddd9a9fe4fbb9f698fd34ea5f5af24a9f66b954d852e14b783a29a"
+    },
+    {
+      "path": "outputs/step3_sobol_sensitivity.svg",
+      "bytes": 175590,
+      "sha256": "561b274a947004387995ffeda2f5dbb053516f70b24999d2b70164e474754ffd"
+    },
+    {
+      "path": "outputs/step3_sobol_shape_rankings.csv",
+      "bytes": 3208,
+      "sha256": "2278ca848edce8bac11f2462bd20623b50b651354897711fd4c2028b9b975987"
+    },
+    {
+      "path": "outputs/step3_tertile_stability_tests.csv",
+      "bytes": 1398,
+      "sha256": "0c197cb6406785accde10f4d2b9ec782d69b01dc7ed0baabd68218bafb3157bb"
+    },
+    {
+      "path": "outputs/step3_test_results.txt",
+      "bytes": 665,
+      "sha256": "d482f4f5318eff7f6b49429323bbc1472d7c58913e47f1632188fcb33b1cb242"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 120,
+      "sha256": "e3340bf98d766486b2ef1966cb044921c4b2565d16b6b1a740a2dce58dc7630a"
+    },
+    {
+      "path": "scripts/step3_analyze.py",
+      "bytes": 11293,
+      "sha256": "10fca463b906583d76b9efc6a53b8d098db5fa3b738758a663e11e26f7cfb7f7"
+    },
+    {
+      "path": "scripts/step3_finalize.py",
+      "bytes": 21587,
+      "sha256": "fde9fc9a4c3c56d58e81ca62284a860d7a278dc79f22b3c9c5f66ff8fbe8ff85"
+    },
+    {
+      "path": "scripts/step3_gate3a.py",
+      "bytes": 5007,
+      "sha256": "56858d749a367a7d63c353a861badb670cf0596328dd0a2767e237e8e9a0d19f"
+    },
+    {
+      "path": "scripts/step3_polychromatic_recheck.py",
+      "bytes": 2562,
+      "sha256": "fccf9ea2b4680db1cb370f510b52d4a60316212ffa2f42bc8fe7f19d6c3991a8"
+    },
+    {
+      "path": "scripts/step3_resolution_audit.py",
+      "bytes": 2877,
+      "sha256": "d2443a230e466c9b46ab83207f3a610da237d0922dc2712e443be2fe5552a6ca"
+    },
+    {
+      "path": "scripts/step3_sobol_gsa.py",
+      "bytes": 5772,
+      "sha256": "1c2e4e588eb133c74b62b6e9bcecdb4b709dcb5828ee264acc906265bd14cd88"
+    },
+    {
+      "path": "scripts/step3_virtual_cohort.py",
+      "bytes": 5166,
+      "sha256": "759214bde3c6291f342bf0730d02e262f70a3cbd9684c6f953cdb058368eb88e"
+    },
+    {
+      "path": "src/.___init__.py",
+      "bytes": 4096,
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "path": "src/._constants.py",
+      "bytes": 4096,
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "path": "src/__init__.py",
+      "bytes": 49,
+      "sha256": "a7e2c769d83c731adeb65bd42c92d808415706833055f58ce0d4b23cab27db77"
+    },
+    {
+      "path": "src/constants.py",
+      "bytes": 994,
+      "sha256": "71b9086a55cf25963068d4af4cd6c2a5cb79fa7c5b2c7aef939214452d4238b2"
+    },
+    {
+      "path": "src/experiments/.___init__.py",
+      "bytes": 4096,
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "path": "src/experiments/._cohort_statistics.py",
+      "bytes": 4096,
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "path": "src/experiments/._common.py",
+      "bytes": 4096,
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "path": "src/experiments/._sobol.py",
+      "bytes": 4096,
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "path": "src/experiments/__init__.py",
+      "bytes": 74,
+      "sha256": "9604212a7b747e3801b0f211fe09e480c3c2a1228c9f59b97558d4b9d8e692ec"
+    },
+    {
+      "path": "src/experiments/cohort_statistics.py",
+      "bytes": 11437,
+      "sha256": "fca9cf9422a71ab5c89d6a4e88fa840f079b502283a7d39f65fa6baaa90d5716"
+    },
+    {
+      "path": "src/experiments/common.py",
+      "bytes": 2744,
+      "sha256": "b8cac580d75b594f5501e4dbd64e8955839b74e61881bc8e2a55ca577458785a"
+    },
+    {
+      "path": "src/experiments/sobol.py",
+      "bytes": 1574,
+      "sha256": "934f0ee81a7d6f7f06d0876c32b10c9801a8ea638e81563b698f85a61568a3d8"
+    },
+    {
+      "path": "src/eye_model/.___init__.py",
+      "bytes": 4096,
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "path": "src/eye_model/._cohort_generator.py",
+      "bytes": 4096,
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "path": "src/eye_model/._dispersion.py",
+      "bytes": 4096,
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "path": "src/eye_model/._finite_bundle.py",
+      "bytes": 4096,
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "path": "src/eye_model/._parametric_eye.py",
+      "bytes": 4096,
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "path": "src/eye_model/__init__.py",
+      "bytes": 121,
+      "sha256": "b40c806a012c6f7bc7da6efcfb3090ab8df7652fdf4df516c7f650978fa92cbc"
+    },
+    {
+      "path": "src/eye_model/cohort_generator.py",
+      "bytes": 6158,
+      "sha256": "b6a065280f45b7dd6447140269e1807d0b11aecf41fc1cc6cbfc9d7fdb817e21"
+    },
+    {
+      "path": "src/eye_model/dispersion.py",
+      "bytes": 873,
+      "sha256": "55998d36956ddbcad3479c12b6bebc8486ce1c6a9aaac637db31129b1569a9fc"
+    },
+    {
+      "path": "src/eye_model/finite_bundle.py",
+      "bytes": 13442,
+      "sha256": "226759f5327f900516734a13d4c9d910d5260dd799edc7ede1b8aad9dcf14e72"
+    },
+    {
+      "path": "src/eye_model/parametric_eye.py",
+      "bytes": 7956,
+      "sha256": "b7698840b67e7785f2acd61869708c59cef715835ebfcb20d768ab5d3f190363"
+    },
+    {
+      "path": "src/lens_model/.___init__.py",
+      "bytes": 4096,
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "path": "src/lens_model/._spectacle.py",
+      "bytes": 4096,
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "path": "src/lens_model/__init__.py",
+      "bytes": 152,
+      "sha256": "8662a0af2edabca8d52fbf10eb9d1de22fc86405b613b740534b89bec1152bf6"
+    },
+    {
+      "path": "src/lens_model/spectacle.py",
+      "bytes": 11993,
+      "sha256": "cd3986f26a0f935ef58c328edfb7dc43a40529ad5d04680c3ed4766bee86cbbf"
+    },
+    {
+      "path": "src/metrics/.___init__.py",
+      "bytes": 4096,
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "path": "src/metrics/._optical_metrics.py",
+      "bytes": 4096,
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "path": "src/metrics/._polychromatic.py",
+      "bytes": 4096,
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "path": "src/metrics/._refraction.py",
+      "bytes": 4096,
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "path": "src/metrics/._wavefront.py",
+      "bytes": 4096,
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "path": "src/metrics/__init__.py",
+      "bytes": 86,
+      "sha256": "737735d7080f33a3416adc17ef76990a7bf6406f8a3b4782af1619aea6a7afae"
+    },
+    {
+      "path": "src/metrics/optical_metrics.py",
+      "bytes": 17569,
+      "sha256": "0d08e9e5db4d7034cefc056986871d4e8ccf93550e21bd4acad9827e3578270b"
+    },
+    {
+      "path": "src/metrics/polychromatic.py",
+      "bytes": 2216,
+      "sha256": "867e5fc3bfc8aa0c2209935b89c6bf714e0cc6f446cbafafef3daa7d3da9e745"
+    },
+    {
+      "path": "src/metrics/refraction.py",
+      "bytes": 657,
+      "sha256": "83eb8d5246d7bf49e8f961537ad584d4eafdcf37d8f3d78397e0863c16431ecf"
+    },
+    {
+      "path": "src/metrics/wavefront.py",
+      "bytes": 3762,
+      "sha256": "a4c0e4390c2eabe51f21f2a70b6cb699111520c7a6faf67fa1c473204300aa5c"
+    },
+    {
+      "path": "tests/test_eye_conventions.py",
+      "bytes": 5371,
+      "sha256": "d8bf5b144fa979ea70fa407cc6aafad1336de4f405168ae446f67f23bd2935b6"
+    },
+    {
+      "path": "tests/test_lens_metrics.py",
+      "bytes": 12709,
+      "sha256": "3a434ced4703ff0ee7e1d50a4f9ab718fb6c72286eae27e987039f730ff6e088"
+    },
+    {
+      "path": "tests/test_optical_backends.py",
+      "bytes": 2026,
+      "sha256": "c8cdf39d9ef2cb47fbffb1e0709cf4231723af90c2f68782d35e066aea24579f"
+    },
+    {
+      "path": "tests/test_step3.py",
+      "bytes": 5570,
+      "sha256": "7e1c84a561daeb0c33f972e34b94ad74ac457572aae0ee1f72ebe4f788516b78"
+    }
+  ],
+  "public_release_note": "Public portability baseline; original manifest retained in provenance/original. Only the checkpoint directory in common.py changed."
+}

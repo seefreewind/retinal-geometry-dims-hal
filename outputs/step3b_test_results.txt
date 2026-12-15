@@ -1,0 +1,20 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.13, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Volumes/硬盘2/近视防控镜片可行性评估
+configfile: pytest.ini
+testpaths: tests
+collected 79 items
+
+tests/test_eye_conventions.py ................                           [ 20%]
+tests/test_lens_metrics.py ......................................        [ 68%]
+tests/test_optical_backends.py ....                                      [ 73%]
+tests/test_step3.py ...........                                          [ 87%]
+tests/test_step3b.py ..........                                          [100%]
+
+=============================== warnings summary ===============================
+tests/test_step3b.py::test_reused_saltelli_matrix_is_exactly_identical
+  /Volumes/硬盘2/近视防控镜片可行性评估/src/experiments/step3b_support.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+    raw = pd.read_csv(OUT/"step3_sobol_evaluations.csv", float_precision="round_trip").sort_values("sample_id")
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 79 passed, 1 warning in 43.11s ========================

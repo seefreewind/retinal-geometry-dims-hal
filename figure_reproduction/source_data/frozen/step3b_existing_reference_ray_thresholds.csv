@@ -1,0 +1,7 @@
+evidence_level,n_eyes,scenario,field_deg,lens,grid,n_lenslet_rays,lenslet_energy_mean_D,boundary_band_minus1_5_to_plus0_5,saturated_below_minus2,below_minus0_5,total_accepted_energy_lenslet_fraction
+saved_reference_eye_only_not_cohort,1,distance,15,DIMS,257,2622,-2.869407553652019,0.0,1.0,1.0,0.13273332422503992
+saved_reference_eye_only_not_cohort,1,distance,15,HAL,257,4832,-3.565288942465033,0.05173975015793456,0.8812061848801153,1.0,0.2455779104877532
+saved_reference_eye_only_not_cohort,1,distance,25,DIMS,257,7595,-3.363827508605185,0.047151661494266826,0.8196893949585746,1.0,0.4067088241959519
+saved_reference_eye_only_not_cohort,1,distance,25,HAL,257,6937,-4.637775853300657,0.08551960123607417,0.864583661751177,0.9825495222667938,0.3721179820349406
+saved_reference_eye_only_not_cohort,1,reading,0,DIMS,257,6207,-2.9760028003926786,0.0,1.0,1.0,0.35826898654121414
+saved_reference_eye_only_not_cohort,1,reading,0,HAL,257,6945,-3.748957441178377,0.04650993007854371,0.8904222260776796,1.0,0.39927356983458534

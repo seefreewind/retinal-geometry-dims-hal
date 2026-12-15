@@ -1,0 +1,6 @@
+wavelength_nm: 555.0
+field_start_deg: 0
+field_stop_deg: 35
+field_step_deg: 5
+azimuth_deg: 0.0
+pupil_step_mm: 0.001

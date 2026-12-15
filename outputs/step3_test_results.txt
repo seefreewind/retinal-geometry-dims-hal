@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.13, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Volumes/硬盘2/近视防控镜片可行性评估
+configfile: pytest.ini
+testpaths: tests
+collected 69 items
+
+tests/test_eye_conventions.py ................                           [ 23%]
+tests/test_lens_metrics.py ......................................        [ 78%]
+tests/test_optical_backends.py ....                                      [ 84%]
+tests/test_step3.py ...........                                          [100%]
+
+============================= 69 passed in 38.62s ==============================

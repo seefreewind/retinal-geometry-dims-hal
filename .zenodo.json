@@ -1,0 +1,48 @@
+{
+  "title": "Retinal geometry and field-dependent optical signals from DIMS and HAL spectacle lenses: a virtual-cohort and global sensitivity study — code and simulation data",
+  "upload_type": "software",
+  "description": "Reproducible optical simulation code, model configurations, frozen synthetic virtual-eye cohort and direct Sobol outputs, supplementary source tables, and figure reconstruction scripts. The study compares SV, DIMS and HAL lenses in 300 virtual eyes and quantifies field-dependent optical variability. These are computational model outputs, not human participant data or validated clinical efficacy predictions. Adult-derived retinal coefficients and explicit modelling priors are documented; the HAL array uses a documented minimal non-overlap radius regularisation. The original frozen numerical data are preserved. Public code changes only make cache locations portable; the display script exports SVG and PNG by default.",
+  "creators": [
+    {
+      "name": "Qiu, Ling",
+      "affiliation": "The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
+    },
+    {
+      "name": "Zhang, Yu",
+      "affiliation": "The Second Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
+    },
+    {
+      "name": "Zeng, Tiantian",
+      "affiliation": "The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
+    },
+    {
+      "name": "Liu, Jiechen",
+      "affiliation": "The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
+    },
+    {
+      "name": "Xu, Sisi",
+      "affiliation": "The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
+    }
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-15",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "myopia",
+    "retinal geometry",
+    "DIMS",
+    "HAL",
+    "ray tracing",
+    "global sensitivity analysis",
+    "virtual cohort"
+  ],
+  "notes": "Code is MIT licensed. Generated synthetic data and derived source tables are CC BY 4.0; see LICENSE-DATA. Third-party literature PDFs and manuscript drafts are excluded. No new optical cohort simulation was performed for this release.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/seefreewind/retinal-geometry-dims-hal",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
